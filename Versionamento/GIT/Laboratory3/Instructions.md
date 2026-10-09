@@ -1,12 +1,14 @@
-# Laboratório 3 - Ramificações
+# Laboratório 3 - Ramificações :arrows_counterclockwise:
 
 Neste roteiro, será simulado um ddesenvolvimento colaborativo **com o uso de um esquema Git Flow** de um projetod de software por uma equipe de ao menos 2 desenvolvedores(as) que chamaremos de "**DevA**" e "**DevB**"
 
 OBS: No caso de euqipes de mais de 2 pessoas, ajustar o roteiro.
 
+---
+
 ## Passo à Passo :footprints:
 
-### Parte 1: Preparação
+### Parte 1: Preparação :hammer:
 1. Verifiquem se o acesso ao [GitHub](https://githb.com) está configurado adequadamente (vide o Laboratory 1 - Git usando chaves SSH);
 
 2. **DevA**: crie um repositório no github com o rao principal `main`para um projeto de desenvolvimento de um sofisticado _Hello, World!_. Escolha uma liscença e crie também um README com informações sobre o projeto";
@@ -17,7 +19,8 @@ OBS: No caso de euqipes de mais de 2 pessoas, ajustar o roteiro.
 
 5. Clonem o repositório em suas máquinas locais;
 
-### Parte 2: Ramificações sem Conflitos
+
+### Parte 2: Ramificações sem Conflitos :arrow_upper_right:
 
 6. **DevB**: Crie um ramo `developement` (ou `develop`ou `dev`), implemente uma primeira versão do _Hello, World!_ (a mais simples possível), e compartilhe no github;
 
@@ -29,7 +32,8 @@ OBS: No caso de euqipes de mais de 2 pessoas, ajustar o roteiro.
 
 10. **DevB** Atualize o repositório local com as modificações enviadas pelo(a) colega ao GitHub, faça a mesclagem sem conflitos (_ort/recursive startegy_) de `issue2` com development, exclua o ramotemporário e evie as atualizações ao GitHub;
 
-### Parte 3: Ramificações com Conflitos
+
+### Parte 3: Ramificações com Conflitos :collision:
 
 11. **DevB**: Crie um ramo `issue3` para imlemetar uma nova funcionalidade - adicionar um segundo argumento na linha de comando representadndo a lingua a ser utilizada. O valor "pt-br" neste argumento deverá fazer seu progrma imprimir "Olá, <args[0]>!", sendo que qualquer outra coisa deverá resultar no formato original de "Hello, <args[0]>!";
 
@@ -39,7 +43,8 @@ OBS: No caso de euqipes de mais de 2 pessoas, ajustar o roteiro.
 
 14. **DevA**: Atualize o repositório local com as modificações enviadas pelo(a) colega ao GitHub,faça a mesclagem com conflitos de `issue4` com `development`, resolva maualmente o conflito, exclu o ramo temporário e envie as atualizações ao Github;
 
-### Parte 4: Lançamento de Software
+
+### Parte 4: Lançamento de Software :computer:
 
 15. **DevB**: Atualize o repositório local com as modificações enviadas pelo (a) colega ao GitHub, faça a mesclagem de `development`com `main`, adicione a tag `v1.0` e envie tudo ao Github;
 
@@ -47,7 +52,8 @@ OBS: No caso de euqipes de mais de 2 pessoas, ajustar o roteiro.
 
 17. **DevB**: Se o repositório no Github for público, clique em _Insights_ > _Network_ e compare o grafo de __commits_ produzido pelo GitHub com o produzido pelo Git no passo anterior;
 
-### Parte 5: Desafios Extras
+
+### Parte 5: Desafios Extras :crossed_swords:
 
 - Simule um(a) `Dev` começar a implementar uma nova funcionalidade (em um ramo temporário à partir de `development`) enquanto outro(a) cria um ramo `hotfix` direto na `main` para corrigir um bug. Depois do bug corrigido, mescle `hotfix` cm `main`(crie uma nova tag de versão - Exemplo: `v1.01`) e com `development` para que a correção do bug também sej feita na versão de desenvolvimento. Ao concluir a funcionalidade, faça a mesclagem do ramotemporário com `development` e resolva os conflitos se houver. Exclua todos os ramos temporários, verifique o grafo com `git log` para verificar se está tudo certo;
 
