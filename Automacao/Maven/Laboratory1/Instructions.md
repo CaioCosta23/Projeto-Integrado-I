@@ -4,7 +4,7 @@ Neste roteiro, vamos construir uma aplicação simples, que lê dados disponíve
 
 Este roteiro pode ser feito sozinho ou em grupo (no estilo programação em pares). Caso seja feito em grupo, aproveito para compartilhar o código no GitHub e divida as tarefas entre os membros do grupo, enviando  obtendo o código do repositório compartilhado.
 
-O resultado final do roteiro deste laboratório estará disponível num [repositrio do GitHub](https://github.com/vitorsouza/pi1/lifexprinter). Recomenda-se, no entanto, seguir o roteiro primeiro, sem olhar o código pronto, deixando para compará-lo com seu resultado posteriormente ou consultando pontualmente em caso de dúvida.
+O resultado final do roteiro deste laboratório estará disponível num [repositrio do GitHub](https://github.com/vitorsouza/pi1-lifexprinter). Recomenda-se, no entanto, seguir o roteiro primeiro, sem olhar o código pronto, deixando para compará-lo com seu resultado posteriormente ou consultando pontualmente em caso de dúvida.
 
 ---
 
